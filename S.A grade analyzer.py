@@ -1,9 +1,9 @@
 import streamlit as st
 
-st.set_page_config(page_title="Massar Average", layout="centered")
+st.set_page_config(page_title="sttoped Average", layout="centered")
 
-st.title("📘 Massar Average Calculator")
-st.caption("Starter version – coefficients fixed to 1")
+st.title("📘 Average Calculator(if you are watrib or hshomi, go f yourself )")
+st.caption("by imran, for imran(if you dont know english not my probleme)")
 
 st.divider()
 
